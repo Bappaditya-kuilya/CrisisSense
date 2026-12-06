@@ -1,0 +1,6 @@
+{
+  "name": "CrisisSense",
+  "description": "AI Emergency Triage Command Center transforming multilingual disaster messages into a ranked, explainable, human-verifiable action queue.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --ushahidi-charcoal: #21252a;
+    --ushahidi-charcoal-soft: #2b3138;
+    --ushahidi-slate: #373e46;
+    --ushahidi-gold: #ffc334;
+    --ushahidi-gold-hover: #e3ac24;
+    --ushahidi-gold-deep: #8a6500;
+    --ushahidi-canvas: #f3f4f6;
+    --ushahidi-surface: #ffffff;
+    --ushahidi-border: #d8dce2;
+    --ushahidi-ink: #1a1a1a;
+    --ushahidi-muted: #525860;
+    --ushahidi-critical: #de0000;
+    --ushahidi-high: #b45309;
+    --ushahidi-medium: #2274b4;
+    --ushahidi-verified: #2f8520;
+  }
+
+  html {
+    font-family: 'Lato', 'Noto Sans Devanagari', 'Noto Sans Bengali', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--ushahidi-ink);
+    background-color: var(--ushahidi-canvas);
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Leaflet map Ushahidi visual refinement */
+.leaflet-container {
+  font-family: 'Lato', 'Noto Sans Devanagari', 'Noto Sans Bengali', sans-serif;
+  background-color: #e8edf2;
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 6px;
+  border: 1px solid #d8dce2;
+  box-shadow: 0 8px 24px rgba(33, 37, 42, 0.14);
+}
